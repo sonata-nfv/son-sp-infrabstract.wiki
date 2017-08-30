@@ -1,11 +1,13 @@
 # VIM Adaptor API Reference
 
 ##Add Compute VIM
+
 Register a Compute VIM to the VIM-Adaptor.
-**topic:** > infrastructure.management.compute.add
-**data:** > { vim_type: String, configuration: { tenant_ext_router: String, tenant_ext_net: String, tenant: String }, city: String, country: String, vim_address: String, username: String, pass: String }
-**return:** > {request_status: String, uuid: String, message: String}, 
-when request_status is "COMPLETED", uuid fields carries the UUID of the registered VIM and message field is null, when request_status is "ERROR", message field carries a string with the error message, and the uuid field is empty.
+
+* **topic:** > `infrastructure.management.compute.add`
+* **data:** > `{ vim_type: String, configuration: { tenant_ext_router: String, tenant_ext_net: String, tenant: String }, city: String, country: String, vim_address: String, username: String, pass: String }`
+* **return:**  `{request_status: String, uuid: String, message: String}`  when request_status is "COMPLETED", uuid fields carries the UUID of the registered VIM and message field is null, when request_status is "ERROR", message field carries a string with the error message, and the uuid field is empty.
+
 
 Add Network VIM[edit]
 Register a Network VIM to the VIM-Adaptor, also specifying the Compute VIM to which it is attached.
