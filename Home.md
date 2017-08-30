@@ -4,12 +4,13 @@ The Infrastructure Abstraction allows the MANO's entities to interact with the i
 It is composed of two main modules, the Virtual Infrastructure Manager Adaptor (VIM Adaptor) and the WAN infrastructure Manager Adaptor (WAN Adaptor). The VIM Adaptor is responsible for exposing an interface to interact with one or more VIMs, managing computational, network or storage resource in one or more NVFi Points of Presence to the Sonata MANO framework. The WIM Adaptor allows the service platform to manage network resources connecting different NFVI-PoPs in a vendor agnostic fashion, in order to provide connectivity to the deployed services.
 ## Documentation 
 ### VIM Adaptor
-1. [Introduction](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/Vim-Adaptor)
+1. [Introduction](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/VIM-Adaptor)
 2. [Architecture](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/VIM-Adaptor-Architecture)
-3. [Usage](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/VIM-Adaptor-API-Reference)
+3. [API Reference](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/VIM-Adaptor-API-Reference)
+4. [Usage and examples](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/VIM-Adaptor-Usage)
 ### WIM Adaptor
-1. [Introduction](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/IntroductionWIM)
+1. [Introduction](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/WIM-Adaptor)
 2. [Architecture](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/WIM-Adaptor-Architecture)
-3. [Usage](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/WIM-Adaptor-API-Reference)
+3. [API Reference](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/WIM-Adaptor-API-Reference)
 ### Installation
 1. [Infrastructure Abstraction Build and Installation](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/Infrastructure-Abstraction-Build-and-Installation)
