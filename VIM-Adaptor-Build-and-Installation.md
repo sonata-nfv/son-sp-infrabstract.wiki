@@ -21,7 +21,8 @@ Infrastructure Abstraction is developed in Java and packaged as two Docker conta
 ```
 Anyway, those values are more be easily set through the docker environment variables stated below, together with their default values:
 
-`ENV broker_host broker
+```
+ENV broker_host broker
 ENV broker_port 5672
 ENV broker_exchange son-kernel
 ENV broker_uri amqp://guest:guest@broker:5672/%2F
@@ -29,11 +30,13 @@ ENV broker_uri amqp://guest:guest@broker:5672/%2F
 ENV repo_host postgres
 ENV repo_port 5432
 ENV repo_user sonatatest
-ENV repo_pass sonata`
+ENV repo_pass sonata
+```
 
 These values are set inside the 'dockerised' configuration files through the following script, also packaged in the container.
 
-`#!/bin/bash
+```
+#!/bin/bash
 
 sed "s#BROKERURL#$broker_uri#" -i /etc/son-mano/broker.config
 sed -i "s/BROKEREXCHANGE/$broker_exchange/" /etc/son-mano/broker.config
@@ -41,7 +44,8 @@ sed -i "s/BROKEREXCHANGE/$broker_exchange/" /etc/son-mano/broker.config
 sed -i "s/REPOHOST/$repo_host/" /etc/son-mano/postgres.config
 sed -i "s/REPOPORT/$repo_port/" /etc/son-mano/postgres.config
 sed -i "s/REPOUSER/$repo_user/" /etc/son-mano/postgres.config
-sed -i "s/REPOPASS/$repo_pass/" /etc/son-mano/postgres.config`
+sed -i "s/REPOPASS/$repo_pass/" /etc/son-mano/postgres.config
+```
 
 ## VIMs and WIMs configuration 
 
