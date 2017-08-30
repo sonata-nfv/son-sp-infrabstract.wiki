@@ -13,7 +13,7 @@ Retrieve a list of the WIMs registered to the WIM-Adaptor.
 
 * **topic:** `infrastructure.management.wan.list`
 * **data:** `null`
-* **return:* `[{uuid: String, name: String, attached_vims: [Strings]}]`
+* **return:** `[{uuid: String, name: String, attached_vims: [Strings]}]`
 
 ## Link VIM to WIM
 Store in the WIM repository the connection information of a NFVI-PoP (i.e. Compute VIM) to a specific WIM. 
@@ -27,7 +27,7 @@ Store in the WIM repository the connection information of a NFVI-PoP (i.e. Compu
 Configure the WAN to allow traffic flow defined by the pair (''ingress_nap'',''egress_nap'') to be steered through the NFVI-PoP where VNFs of the relevant service instance are deployed.
 
 * **topic:** `infrastructure.service.wan.configure`
-* **data:** `{wim_uuid: String, ingress_nap: String, egress_nap: String, vims: [String]}`
+* **data:** `{service_instance_id: String, vim_list: [{uuid: String, order:int}], nap:{ingresses: [{location: String, nap: String}], egresses: [{location: String, nap: String}] }}`
 * **return:** `{request_status: String, message: String}`, when __request_status__ is "COMPLETED", __message__ field is empty, when __request_status__ is "ERROR", message field carries a string with the error message.
 
 ## Deconfigure WAN for service instance
@@ -35,5 +35,5 @@ Configure the WAN to allow traffic flow defined by the pair (''ingress_nap'',''e
 Remove the WAN configuration associated with a Network Service instance.
 
 * **topic:** `infrastructure.service.wan.deconfigure`
-* **data:** `{service_instance_uuid: [String]}`
+* **data:** `{service_instance_id: [String]}`
 * **return:** `{request_status: String, message: String}`, when __request_status__ is "COMPLETED", __message__ field is empty, when __request_status__ is "ERROR", message field carries a string with the error message.
