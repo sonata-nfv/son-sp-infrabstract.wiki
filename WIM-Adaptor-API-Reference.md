@@ -4,8 +4,8 @@
 Register a WIM to the WIM-Adaptor.
 
 * **topic:** `infrastructure.management.wan.add`
-* **data:** `{wim_vendor: String, wim_address: String, username: String, pass: String}``, allowed values for __wim_vendor__ is "VTN" and "MOCK", when one wants a deployment without WAN configuration.
-* **return:** `{request_status: String, uuid: String, message: String}`, when __request_status__ is "COMPLETED", __uuid__ fields carries the UUID of the registered WIM and __message__ field is null, when __request_status__ is "ERROR", __message__ field carries a string with the error message, and the __uuid__ field is empty.
+* **data:** `{wim_vendor: String, wim_address: String, username: String, pass: String}``, allowed values for _wim_vendor_ is "VTN" and "MOCK", when one wants a deployment without WAN configuration.
+* **return:** `{request_status: String, uuid: String, message: String}`, when _request_status_ is "COMPLETED", _uuid_ fields carries the UUID of the registered WIM and _message_ field is null, when _request_status_ is "ERROR", _message_ field carries a string with the error message, and the _uuid_ field is empty.
 
 ## List WIMs
 
@@ -20,7 +20,7 @@ Store in the WIM repository the connection information of a NFVI-PoP (i.e. Compu
 
 * **topic:** `infrastructure.management.wan.attach`
 * **data:** `{wim_uuid: String, vim_uuid: String, vim_address: String}`
-* **return:** `{request_status: String, message: String}`, when __request_status__ is "COMPLETED", __message__ field is empty, when __request_status__ is "ERROR", __message__ field carries a string with the error message.
+* **return:** `{request_status: String, message: String}`, when _request_status_ is "COMPLETED", _message_ field is empty, when _request_status_ is "ERROR", _message_ field carries a string with the error message.
 
 ## Configure WAN for service instance
 
@@ -28,7 +28,7 @@ Configure the WAN to allow traffic flow defined by the pair (''ingress_nap'',''e
 
 * **topic:** `infrastructure.service.wan.configure`
 * **data:** `{service_instance_id: String, vim_list: [{uuid: String, order:int}], nap:{ingresses: [{location: String, nap: String}], egresses: [{location: String, nap: String}] }}`
-* **return:** `{request_status: String, message: String}`, when __request_status__ is "COMPLETED", __message__ field is empty, when __request_status__ is "ERROR", message field carries a string with the error message.
+* **return:** `{request_status: String, message: String}`, when _request_status_ is "COMPLETED", _message_ field is empty, when _request_status_ is "ERROR", message field carries a string with the error message.
 
 ## Deconfigure WAN for service instance
 
@@ -36,4 +36,4 @@ Remove the WAN configuration associated with a Network Service instance.
 
 * **topic:** `infrastructure.service.wan.deconfigure`
 * **data:** `{service_instance_id: [String]}`
-* **return:** `{request_status: String, message: String}`, when __request_status__ is "COMPLETED", __message__ field is empty, when __request_status__ is "ERROR", message field carries a string with the error message.
+* **return:** `{request_status: String, message: String}`, when _request_status_ is "COMPLETED", _message_ field is empty, when _request_status_ is "ERROR", message field carries a string with the error message.
