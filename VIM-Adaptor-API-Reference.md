@@ -69,7 +69,8 @@ Scaling a VNF given the VNF instance ID and a list VDUs and the updated number o
 For each NFVI-PoP involved in the deployment of a network service, the function chaining between VNFs deployed in the same PoP is configured following the specification contained in the NS Forwarding graph and configured for the flows specified in the ingress_nap and egress_nap list, which is retrieved from the information specified by the SP user during the service instantiation request described in the D43_BSS_Module.
 
 * **topic:** `infrastructure.chain.configure`
-* **data:**```
+* **data:**
+`
 {
  service_instance_id: String, 
  nsd: SonataNSDescriptor, 
@@ -78,7 +79,7 @@ For each NFVI-PoP involved in the deployment of a network service, the function 
  ingress_nap: [{ segment:String }], 
  egress_nap: [{ segment:String }]
 }
-```
+`
 
 * **return:** `{request_status: String, message: String}`, when request_status is "COMPLETED", message field is empty, when request_status is "ERROR", message field carries a string with the error message.
 
