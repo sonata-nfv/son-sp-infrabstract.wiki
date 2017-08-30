@@ -1,11 +1,38 @@
 # Infrastructure Abstraction Build and Installation
 
 ## Build the Infrastructure Abstraction
+Infrastructure Abstraction is developed in Java and packaged as two Docker containers, one for the '''VIM-Adaptor''' and one for the '''WIM-adaptor'''. These two containers use the SP's '''PostgreSQL''' database to store infrastructure related information and the SP's '''RabbitMQ''' message bus is used to exchange messages with the other SP modules.
 
+### VIM Adaptor
+To build the VIM-Adaptor simply move into the `VIM-Adaptor` sub-folder of this repo and run:
+`docker build -t VIM-Adaptor .`
 
 To start the VIM-Adaptor run:
-`docker run -d --name son-sp-infrabstract son-sp-infrabstract /docker-entrypoint.sh`
-The relevant environment variables you can pass are:
+
+`docker run -d --name VIM-Adaptor VIM-Adaptor /docker-entrypoint.sh`
+
+The relevant environment variables you can pass to the container are:
+
+```
+broker_host=son-broker 
+broker_uri=amqp://guest:guest@son-broker:5672/%2F 
+repo_host=x.x.x.x
+repo_port=5432
+repo_user=sonatatest
+repo_pass=sonata
+```
+
+### WIM-Adaptor
+
+To build the VIM-Adaptor simply move into the `WIM-Adaptor` sub-folder of this repo and run:
+`docker build -t wim-adaptor .`
+
+To start the VIM-Adaptor run:
+
+`docker run -d --name wim-adaptor wim-adaptor /docker-entrypoint.sh`
+
+The relevant environment variables you can pass to the container are:
+
 ```
 broker_host=son-broker 
 broker_uri=amqp://guest:guest@son-broker:5672/%2F 
@@ -16,8 +43,7 @@ repo_pass=sonata
 ```
 
 ## Basic configuration 
-
-Infrastructure Abstraction is developed in Java and packaged as two Docker containers, one for the '''VIM-Adaptor''' and one for the '''WIM-adaptor'''. These two containers use the SP's '''PostgreSQL''' database to store infrastructure related information and the SP's '''RabbitMQ''' message bus is used to exchange messages with the other SP modules, therefore basic configurations are limited to the connectivity parameters to these two entities. What follows is valid for both the VIM-Adaptor and the WIM-Adaptor container. These configuration parameters are stored in relevant configuration files that are passed to the container in the container building phase.
+Basic configurations are limited to the connectivity parameters to these two entities. What follows is valid for both the VIM-Adaptor and the WIM-Adaptor container. These configuration parameters are stored in relevant configuration files that are passed to the container in the container building phase.
 
 ```
 {
