@@ -12,6 +12,7 @@ It is composed of two main modules, the Virtual Infrastructure Manager Adaptor (
 1. [Introduction](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/WIM-Adaptor)
 2. [Architecture](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/WIM-Adaptor-Architecture)
 3. [API Reference](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/WIM-Adaptor-API-Reference)
+4. [Usage and examples](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/WIM-Adaptor-Usage)
 ### Infrastructure Utilities
 1. [SONATA SFC Agent](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/SONATA-SFC-Agent)
 2. [SONATA WIM](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/SONATA-WIM)
