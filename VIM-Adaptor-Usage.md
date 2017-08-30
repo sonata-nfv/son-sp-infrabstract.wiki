@@ -1,4 +1,4 @@
-# Multi-PoP Deployment example
+## Multi-PoP Deployment example
 To better understand how the combination of these wrapper and models can be used to ensure the foreseen functionalities we will navigate through an example. The following figure shows the initial state of a NFVI composed by two PoP, both using their instance of OpenStack heat as a compute VIM (VIM1 and VIM2 in the figure), a Glance instance as a Storage VIM and an instance of our OVS SFC agent as Network VIM. (for simplicity, we omit Glance and the compute VIM operation from the picture). 
 
 ![Initial state of two NFVI-PoP, the relevant VIMs and the IA entities](http://wiki.sonata-nfv.eu/images/8/83/InitState.png)
