@@ -1,6 +1,6 @@
 # VIM Adaptor API Reference
 
-##Add Compute VIM
+## Add Compute VIM
 
 Register a Compute VIM to the VIM-Adaptor.
 
