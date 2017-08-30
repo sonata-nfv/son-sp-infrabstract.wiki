@@ -10,6 +10,6 @@ It is composed of two main modules, the Virtual Infrastructure Manager Adaptor (
 ### WIM Adaptor
 1. [Introduction](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/IntroductionWIM)
 2. [Architecture](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/WIM-Adaptor-Architecture)
-3. [Usage](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/WIM-Adaptor-API-
+3. [Usage](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/WIM-Adaptor-API-Reference)
 ### Installation
-1. [Infrastructure Abstration Build and Installation](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/Infrastructure-Abstraction-Build-and-Installation)
+1. [Infrastructure Abstraction Build and Installation](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/Infrastructure-Abstraction-Build-and-Installation)
