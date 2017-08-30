@@ -4,16 +4,21 @@
 
 Infrastructure Abstraction is developed in Java and packaged as two Docker containers, one for the '''VIM-Adaptor''' and one for the '''WIM-adaptor'''. These two containers use the SP's '''PostgreSQL''' database to store infrastructure related information and the SP's '''RabbitMQ''' message bus is used to exchange messages with the other SP modules, therefore basic configurations are limited to the connectivity parameters to these two entities. What follows is valid for both the VIM-Adaptor and the WIM-Adaptor container. These configuration parameters are stored in relevant configuration files that are passed to the container in the container building phase.
 
-`{
+```
+{
     "repo_host": "REPOHOST",
     "repo_port": "REPOPORT",
     "user": "REPOUSER",
     "pass": "REPOPASS",
-}`
-`{
+}
+```
+
+```
+{
     "broker_url": "BROKERURL",
     "exchange": "BROKEREXCHANGE"
-}`
+}
+```
 Anyway, those values are more be easily set through the docker environment variables stated below, together with their default values:
 
 `ENV broker_host broker
