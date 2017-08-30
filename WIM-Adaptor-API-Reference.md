@@ -29,3 +29,11 @@ Configure the WAN to allow traffic flow defined by the pair (''ingress_nap'',''e
 * **topic:** `infrastructure.service.wan.configure`
 * **data:** `{wim_uuid: String, ingress_nap: String, egress_nap: String, vims: [String]}`
 * **return:** `{request_status: String, message: String}`, when __request_status__ is "COMPLETED", __message__ field is empty, when __request_status__ is "ERROR", message field carries a string with the error message.
+
+## Deconfigure WAN for service instance
+
+Remove the WAN configuration associated with a Network Service instance.
+
+* **topic:** `infrastructure.service.wan.deconfigure`
+* **data:** `{service_instance_uuid: [String]}`
+* **return:** `{request_status: String, message: String}`, when __request_status__ is "COMPLETED", __message__ field is empty, when __request_status__ is "ERROR", message field carries a string with the error message.
