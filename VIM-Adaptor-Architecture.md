@@ -13,7 +13,7 @@ Call processors can access the available VIMs using the Wrapper bay. It allows t
 The VIM adaptor offers the technology independent view of the resource to the MANO framework through the concept of VIM wrapper. These wrappers hide statuse, configurations, functions and implementations which are specific for each technology (OpenStack, OpenVIM, vCloud, OpenDaylight, VTN, etc...). VIM Wrappers are divided into three categories:
 * Compute Wrapper: Wraps a VIM to deploy virtual machines, create virtual networks, virtual routers and virtual ports.
 * Network Wrapper: Wraps a VIM to deploy rules and rule sets to enforce Service Function Chaining or other network policies.
-*Storage Wrapper: Wraps a VIM to store and retrieve VDU images.
+* Storage Wrapper: Wraps a VIM to store and retrieve VDU images.
 
 Each of this wrapper is designed to be an interface, offering specific functions which are combined to implement the IA API. Compute, Network and Storage wrappers are considered as the three parts of a NFVI-PoP, so to able to store Virtual Machines (VMs) images, deploy these VMs and configure their internal networking. For this reason, for each Compute wrapper registered to the IA, there must be a relevant Storage wrapper to store the images needed for the service deployment, and a relevant Network wrapper to enforce network configuration on the instances of these images.
 
