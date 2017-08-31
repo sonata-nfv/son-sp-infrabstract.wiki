@@ -16,7 +16,7 @@ Register a Network VIM to the VIM-Adaptor, also specifying the Compute VIM to wh
 * **data:** `{ vim_type: String, vim_address: String, username: String, city: String, country: String, pass: String, configuration: { compute_uuid: String } }`, compute_uuid must contain the UUID of a compute VIM already registered to the platform.
 * **return:** `{request_status: String, uuid: String, message: String}`, when request_status is "COMPLETED", uuid fields carries the UUID of the registered VIM and message field is null, when request_status is "ERROR", message field carries a string with the error message, and the uuid field is empty.
 
-## List Compute VIM[edit]
+## List Compute VIM
 
 Return a list of the registered compute VIMs, along with basic information on the resource totally available and consumed in this VIM.
 
