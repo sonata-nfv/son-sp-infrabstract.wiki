@@ -56,13 +56,15 @@ Deploy a VNF given the relevant VNFD, the UUID of the compute VIM in which the V
 * **data:** `{vim_uuid: String, service_instance_id: String, vnfd: SonataVNFDescriptor}
 * **return:** `{ instanceName: String, instanceVimUuid: String, vimUuid: String, request_status: String, vnfr: SonataVNFRecord }`
 
-* Scale a VNF instance for a Service
+## Scale a VNF instance for a Service
 
 Scaling a VNF given the VNF instance ID and a list VDUs and the updated number of instances per VDU. This call returns an incomplete VNF Record containing the updated fields that are generated at the infrastructural level.
 
 * **topic:** `infrastructure.function.scale`
 * **data:** `{vnf_instance_id: String, vdus: [{ vdu_id: String, updated_instances_number: String }]}`
 * **return:** `{request_status: String, message: String, vnfr: SonataVNFRecord}` when request_status is "COMPLETED", message field is empty, when request_status is "ERROR", message field carries a string with the error message.
+
+**NOTE**: This functionality is still under development.
 
 ## Configure intra-PoP chaining[edit]
 
