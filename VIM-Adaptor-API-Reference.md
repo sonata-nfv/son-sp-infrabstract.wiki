@@ -78,8 +78,8 @@ For each NFVI-PoP involved in the deployment of a network service, the function 
  nsd: SonataNSDescriptor, 
  vnfds: [{ SonataVNFDescriptor }], 
  vnfrs: [{ SonataVNFRecord }], 
- ingress_nap: [{ segment:String }], 
- egress_nap: [{ segment:String }]
+ ingresses: [{ location:String, nap:x.x.x.x/y }], 
+ egresses: [{ location:String, nap:x.x.x.x/y }]
 }
 `
 
