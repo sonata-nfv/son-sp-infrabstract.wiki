@@ -66,7 +66,7 @@ Scaling a VNF given the VNF instance ID and a list VDUs and the updated number o
 
 **NOTE**: This functionality is still under development.
 
-## Configure intra-PoP chaining[edit]
+## Configure intra-PoP chaining
 
 For each NFVI-PoP involved in the deployment of a network service, the function chaining between VNFs deployed in the same PoP is configured following the specification contained in the NS Forwarding graph and configured for the flows specified in the ingress_nap and egress_nap list, which is retrieved from the information specified by the SP user during the service instantiation request described in the D43_BSS_Module.
 
