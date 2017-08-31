@@ -6,7 +6,7 @@ Register a Compute VIM to the VIM-Adaptor.
 
 * **topic:** `infrastructure.management.compute.add`
 * **data:** `{ vim_type: String, configuration: { tenant_ext_router: String, tenant_ext_net: String, tenant: String }, city: String, country: String, vim_address: String, username: String, pass: String }`
-* **return:**  `{request_status: String, uuid: String, message: String}`  when request_status is "COMPLETED", uuid fields carries the UUID of the registered VIM and message field is null, when request_status is "ERROR", message field carries a string with the error message, and the uuid field is empty.
+* **return:**  `{request_status: String, uuid: String, message: String}`  when _request_status_ is "COMPLETED", _uuid_ field carries the UUID of the registered VIM and _message_ field is null, when _request_status_ is "ERROR", _message_ field carries a string with the error message, and the _uuid_ field is empty.
 
 ## Add Network VIM
 
@@ -14,7 +14,7 @@ Register a Network VIM to the VIM-Adaptor, also specifying the Compute VIM to wh
 
 * **topic:** `infrastructure.management.network.add`
 * **data:** `{ vim_type: String, vim_address: String, username: String, city: String, country: String, pass: String, configuration: { compute_uuid: String } }`, compute_uuid must contain the UUID of a compute VIM already registered to the platform.
-* **return:** `{request_status: String, uuid: String, message: String}`, when request_status is "COMPLETED", uuid fields carries the UUID of the registered VIM and message field is null, when request_status is "ERROR", message field carries a string with the error message, and the uuid field is empty.
+* **return:** `{request_status: String, uuid: String, message: String}`, when _request_status_ is "COMPLETED", _uuid_ fields carries the UUID of the registered VIM and _message_ field is null, when _request_status_ is "ERROR", _message_ field carries a string with the error message, and the _uuid_ field is empty.
 
 ## List Compute VIM
 
@@ -38,7 +38,7 @@ Remove a VIM from the the VIM-Adaptor, being it a Network VIM or a Compute VIM. 
 
 * **topic:** `infrastructure.management.{network,compute}.remove`
 * **data:** `{uuid:String}`
-* **return:** `{request_status: String, message: String}`, when request_status is "COMPLETED", message field is empty, when request_status is "ERROR", message field carries a string with the error message.
+* **return:** `{request_status: String, message: String}`, when _request_status_ is "COMPLETED", _message_ field is empty, when _request_status_ is "ERROR", _message_ field carries a string with the error message.
 
 ## Prepare NFVI for service deployment
 
@@ -46,7 +46,7 @@ Prepare a list of NFVI-PoP for the deployment of a NS instance. This includes pr
 
 * **topic:** `infrastructure.service.prepare`
 * **data:** `{instance_id: String, vim_list: [{uuid: String, vm_images: [{image_uuid: String, image_url: String}]]}]}`
-* **return:** `{request_status: String, message: String}`, when request_status is "COMPLETED", message field is empty, when request_status is "ERROR", message field carries a string with the error message.
+* **return:** `{request_status: String, message: String}`, when _request_status_ is "COMPLETED", _message_ field is empty, when _request_status_ is "ERROR", _message_ field carries a string with the error message.
 
 ## Deploy a VNF instance for a Service
 
@@ -62,7 +62,7 @@ Scaling a VNF given the VNF instance ID and a list VDUs and the updated number o
 
 * **topic:** `infrastructure.function.scale`
 * **data:** `{vnf_instance_id: String, vdus: [{ vdu_id: String, updated_instances_number: String }]}`
-* **return:** `{request_status: String, message: String, vnfr: SonataVNFRecord}` when request_status is "COMPLETED", message field is empty, when request_status is "ERROR", message field carries a string with the error message.
+* **return:** `{request_status: String, message: String, vnfr: SonataVNFRecord}` when _request_status_ is "COMPLETED", _message_ field is empty, when _request_status_ is "ERROR", _message_ field carries a string with the error message.
 
 **NOTE**: This functionality is still under development.
 
@@ -83,7 +83,7 @@ For each NFVI-PoP involved in the deployment of a network service, the function 
 }
 `
 
-* **return:** `{request_status: String, message: String}`, when request_status is "COMPLETED", message field is empty, when request_status is "ERROR", message field carries a string with the error message.
+* **return:** `{request_status: String, message: String}`, when _request_status_ is "COMPLETED", _message_ field is empty, when _request_status_ is "ERROR", _message_ field carries a string with the error message.
 
 ## Deconfigure intra-PoP chaining
 
@@ -91,11 +91,11 @@ Remove the SFC rules in all NFVI-PoP involved in the deployment of a specific ne
 
 * **topic:** `infrastructure.chain.deconfigure`
 * **data:** `{service_instance_id: String}`
-* **return:** `{request_status: String, message: String}`, when request_status is "COMPLETED" message field is empty, when request_status is "ERROR", message field carries a string with the error message.
+* **return:** `{request_status: String, message: String}`, when _request_status_ is "COMPLETED" _message_ field is empty, when _request_status_ is "ERROR", _message_ field carries a string with the error message.
 
 ## Remove Service instance
 
 Remove all the VNFs instances of a given Network Service instance from the whole NFVI.
 * **topic:** `infrastructure.service.remove`
 * **data:** `{instance_id: String}`
-* **return:** `{request_status: String, message: String}`, when request_status is "COMPLETED" message field is empty, when request_status is "ERROR", message field carries a string with the error message.
+* **return:** `{request_status: String, message: String}`, when _request_status_ is "COMPLETED" _message_ field is empty, when _request_status_ is "ERROR", _message_ field carries a string with the error message.
