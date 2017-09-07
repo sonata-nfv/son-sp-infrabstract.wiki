@@ -16,12 +16,14 @@ The role of WIM is important both in the multi-PoP scenarios, i.e multiple NFVI-
 An example network topology to understand the positioning of the WIM in the general view of ETSI NFV is shown in 
 the following figure.
 
+![Example network topology including the WIM](http://wiki.sonata-nfv.eu/images/c/ca/Wimcontrol.png)
+
 For this example, multiple connectivity services are requested by the Resource Orchestration component of the NFVO:
-*Virtual network between gateway in NFVI-PoP 1 and VNF1.
-*Virtual network between gateway in NFVI-PoP 2 and VNF2.
-*Virtual network between gateway in NFVI-PoP 1 and gateway in NFVI-PoP 2.
-*Physical connectivity service between the physical Endpoint 1 and a gateway in NFVI-PoP 1.
-*Physical connectivity service between the physical Endpoint 2 and a gateway in NFVI-PoP 2.
+* Virtual network between gateway in NFVI-PoP 1 and VNF1.
+* Virtual network between gateway in NFVI-PoP 2 and VNF2.
+* Virtual network between gateway in NFVI-PoP 1 and gateway in NFVI-PoP 2.
+* Physical connectivity service between the physical Endpoint 1 and a gateway in NFVI-PoP 1.
+* Physical connectivity service between the physical Endpoint 2 and a gateway in NFVI-PoP 2.
 
 For this example, multiple connectivity services are requested by the Resource Orchestration component of the NFVO:
 * Virtual network between gateway in NFVI-PoP 1 and VNF1.
@@ -36,4 +38,3 @@ This requires each NFVI-PoP VIM to establish a virtual network within its NFVI-P
 
 In the context of the above section, WIM Adaptor role in SONATA follows the functionalities offered by the VIM adaptor, solely focusing on the abstraction of the WAN towards the MANO framework.
 
-![Example network topology including the WIM](http://wiki.sonata-nfv.eu/images/c/ca/Wimcontrol.png)
