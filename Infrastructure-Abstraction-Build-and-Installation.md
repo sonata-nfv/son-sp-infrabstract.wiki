@@ -60,7 +60,7 @@ Basic configurations are limited to the connectivity parameters to these two ent
     "exchange": "BROKEREXCHANGE"
 }
 ```
-Anyway, those values are more be easily set through the docker environment variables stated below, together with their default values:
+Anyway, those values can be set dinamically through the docker environment variables stated below, together with their default values:
 
 ```
 ENV broker_host broker
