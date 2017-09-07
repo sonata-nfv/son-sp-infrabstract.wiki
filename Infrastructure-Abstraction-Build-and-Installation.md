@@ -1,7 +1,7 @@
 # Infrastructure Abstraction Build and Installation
 
 ## Build the Infrastructure Abstraction
-Infrastructure Abstraction is developed in Java and packaged as two Docker containers, one for the '''VIM-Adaptor''' and one for the '''WIM-adaptor'''. These two containers use the SP's '''PostgreSQL''' database to store infrastructure related information and the SP's '''RabbitMQ''' message bus is used to exchange messages with the other SP modules.
+Infrastructure Abstraction is developed in Java and packaged as two Docker containers, one for the VIM-Adaptor and one for the WIM-adaptor. These two containers use the SP's '''PostgreSQL''' database to store infrastructure related information and the SP's '''RabbitMQ''' message bus is used to exchange messages with the other SP modules.
 
 ### VIM Adaptor
 To build the VIM-Adaptor simply move into the `VIM-Adaptor` sub-folder of this repo and run:
@@ -43,7 +43,7 @@ repo_pass=sonata
 ```
 
 ## Basic configuration 
-Basic configurations are limited to the connectivity parameters to these two entities. What follows is valid for both the VIM-Adaptor and the WIM-Adaptor container. These configuration parameters are stored in relevant configuration files that are passed to the container in the container building phase.
+Basic configurations are limited to the connectivity parameters to these two entities. What follows is valid for both the VIM-Adaptor and the WIM-Adaptor container. These configuration parameters are stored in relevant configuration files ([broker.config](https://github.com/sonata-nfv/son-sp-infrabstract/blob/master/vim-adaptor/broker.config) and [postgres.config](https://github.com/sonata-nfv/son-sp-infrabstract/blob/master/vim-adaptor/postgres.config)) that are passed to the container in the container building phase.
 
 ```
 {
