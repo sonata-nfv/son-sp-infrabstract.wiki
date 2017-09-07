@@ -1,7 +1,11 @@
 The VIM Adaptor is one of the components of the Infrastructure Abstraction layer. It enables the interaction between the Service Platform components and one or more VIM. Using specific wrappers for different VIM implementations, the VIM Adaptor exports a common interface to the Service platform to manage computational and storage resource, deploy and manage services, provide necessary instance information for the monitoring and management facilities of the service platform.
+Currently, available wrapper implementation are:
+* OpenStack Compute Wrapper
+* OVS Network Wrapper
+
 ### Functions
 The VIM Adaptor implements the following functions:
-* VIM Abstraction: The interface exposed to the MANO framework entities is technology independent. It implements methods and API to deploy services, retrieve the VIM(s) status and manage resources, independently from the technology used to manage the virtual infrastructure.
+* VIM Abstraction: The interface exposed to the MANO framework entities is technology independent. It implements methods and APIs to deploy services, retrieve the VIM(s) status and manage resources, independently from the technology used to manage the virtual infrastructure.
 * Resource Discovery: The VIM Adaptor exposes information from the VIM in an abstract form to the MANO framework, collecting and fetching information on resource availability and infrastructure status through the message bus API.
 
 ### Features
