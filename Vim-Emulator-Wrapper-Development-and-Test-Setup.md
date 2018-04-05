@@ -2,7 +2,7 @@
 - /son-sp-infrabstract/vim-adaptor/adaptor/src/test/java/sonata/kernel/vimadaptor/VIMEmuIntegrationTest.java:class-javadoc
 -->
 
-# Standalone execution of son-sp-infraabstract and vim-emu
+# Vim-Emulator Wrapper Development and Test Setup
 ## Prerequisites
 On Ubuntu 16.04:
 * [Java9](http://www.webupd8.org/2015/02/install-oracle-java-9-in-ubuntu-linux.html)
