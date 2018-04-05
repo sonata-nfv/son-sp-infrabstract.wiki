@@ -1,3 +1,7 @@
+<!--Links to this doc:
+- /son-sp-infrabstract/vim-adaptor/adaptor/src/test/java/sonata/kernel/vimadaptor/VIMEmuIntegrationTest.java:class-javadoc
+-->
+
 # Standalone execution of son-sp-infraabstract and vim-emu
 ## Prerequisites
 On Ubuntu 16.04:
