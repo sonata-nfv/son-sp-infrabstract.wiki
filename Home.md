@@ -18,5 +18,5 @@ It is composed of two main modules, the Virtual Infrastructure Manager Adaptor (
 2. [SONATA WIM](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/SONATA-WIM)
 ### Installation
 1. [Infrastructure Abstraction Build and Installation](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/Infrastructure-Abstraction-Build-and-Installation)
-### Standalone
-1. [Setup and test execution](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/Standalone-setup-and-testing)
+### Vim Emulator Wrapper
+1. [Development and Test Setup](https://github.com/sonata-nfv/son-sp-infrabstract/wiki/Standalone-setup-and-testing)
