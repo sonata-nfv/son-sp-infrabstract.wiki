@@ -2,12 +2,11 @@
 - /son-sp-infrabstract/vim-adaptor/adaptor/src/test/java/sonata/kernel/vimadaptor/VIMEmuIntegrationTest.java:class-javadoc
 -->
 
-# Vim-Emulator Wrapper Development and Test Setup
-## Prerequisites
+# Prerequisites
 On Ubuntu 16.04:
 * [Java9](http://www.webupd8.org/2015/02/install-oracle-java-9-in-ubuntu-linux.html)
 * Maven: `sudo apt-get install maven`
-## Set up environment
+# Set up environment
 1. Create configuration files on host system:
 
 `/etc/son-mano/postgres.config`
@@ -33,7 +32,7 @@ On Ubuntu 16.04:
 4. Execute `python examples/osm_default_daemon_topology_2_pop.py` in vim-emu docker container
 
 For further information consult [vim-emu wiki](https://osm.etsi.org/wikipub/index.php/VIM_emulator)
-## Execute tests
+# Execute tests
 Now, everything is ready for executing tests.
 For example, you can execute the VIMEmuIntegrationTest:
 1. Clone repo and start maven workflow producing JARs
