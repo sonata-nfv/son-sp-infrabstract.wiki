@@ -1,5 +1,8 @@
 # Standalone execution of son-sp-infraabstract and vim-emu
-Vim-adaptor is built with Java9
+## Prerequisites
+On Ubuntu 16.04:
+* [Java9](http://www.webupd8.org/2015/02/install-oracle-java-9-in-ubuntu-linux.html)
+* Maven: `sudo apt-get install maven`
 ## Set up environment
 1. Create configuration files on host system:
 
