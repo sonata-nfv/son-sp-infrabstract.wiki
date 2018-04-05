@@ -1,7 +1,24 @@
 # Standalone execution of son-sp-infraabstract and vim-emu
 Vim-adaptor is built with Java9
 ## Set up environment
-1. Place files in /etc/... (to do)
+1. Create configuration files on host system:
+
+`/etc/son-mano/postgres.config`
+```
+{
+    "repo_host": "127.0.0.1",
+    "repo_port": "5432",
+    "user": "sonatatest",
+    "pass": "sonata",
+}
+```
+`/etc/son-mano/broker.config`
+```
+{
+    "broker_url": "",
+    "exchange": ""
+}
+```
 2. Start the database:
 `docker run -d -p 5432:5432 --name son-postgres -e POSTGRES_DB=gatekeeper -e POSTGRES_USER=sonatatest -e POSTGRES_PASSWORD=sonata ntboes/postgres-uuid`
 3. Start vim-emu
