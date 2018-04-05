@@ -30,6 +30,6 @@ For further information consult [vim-emu wiki](https://osm.etsi.org/wikipub/inde
 Now, everything is ready for executing tests.
 For example, you can execute the VIMEmuIntegrationTest:
 1. Clone repo and start maven workflow producing JARs
-2. Invoke VIMEmuIntegrationTest
+2. Invoke VIMEmuIntegrationTest:
 
-`java -cp /usr/share/java/junit.jar:adaptor-0.0.1-SNAPSHOT-jar-with-dependencies.jar org.junit.runner.JUnitCore  sonata.kernel.vimadaptor.VIMEmuIntegrationTest`
+`son-sp-infrabstract/vim-adaptor/adaptor$ mvn -Dtest=VIMEmuIntegrationTest test`
