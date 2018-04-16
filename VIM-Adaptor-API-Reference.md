@@ -1,3 +1,7 @@
+<!--Links to this doc:
+- /son-sp-infrabstract/vim-adaptor/adaptor/src/test/java/sonata/kernel/vimadaptor/VIMEmuIntegrationTest.java#test:inline-comment
+-->
+
 # VIM Adaptor API Reference
 
 ## Add Compute VIM
