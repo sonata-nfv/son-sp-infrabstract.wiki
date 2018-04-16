@@ -22,7 +22,7 @@ Return a list of the registered compute VIMs, along with basic information on th
 
 * **topic:** `infrastructure.management.compute.list`
 * **data:** null
-* **return:**  `{[{vim_uuid: String, vim_city: String, vim_name: String, vim_endpoint: String, memory_total: int, memory_used: int, core_total: int, core_used: int}]}`
+* **return:**  `{[{vim_uuid: String, vim_city{ service_instance_id: String, nsd: SonataNSDescriptor, vnfds: [{ SonataVNFDescriptor }], vnfrs: [{ SonataVNFRecord }], ingresses: [{ location:String, nap:x.x.x.x/y }], egresses: [{ location:String, nap:x.x.x.x/y }] }: String, vim_name: String, vim_endpoint: String, memory_total: int, memory_used: int, core_total: int, core_used: int}]}`
 
 ## List Network VIM
 
@@ -70,9 +70,9 @@ Scaling a VNF given the VNF instance ID and a list VDUs and the updated number o
 
 For each NFVI-PoP involved in the deployment of a network service, the function chaining between VNFs deployed in the same PoP is configured following the specification contained in the NS Forwarding graph and configured for the flows specified in the ingress_nap and egress_nap list, which is retrieved from the information specified by the SP user during the service instantiation request described in the D43_BSS_Module.
 
-* **topic:** `infrastructure.chain.configure`
+* **topic:** `infrastructure.service.chain.configure`
 * **data:**
-`
+```
 {
  service_instance_id: String, 
  nsd: SonataNSDescriptor, 
@@ -81,7 +81,7 @@ For each NFVI-PoP involved in the deployment of a network service, the function 
  ingresses: [{ location:String, nap:x.x.x.x/y }], 
  egresses: [{ location:String, nap:x.x.x.x/y }]
 }
-`
+```
 
 * **return:** `{request_status: String, message: String}`, when _request_status_ is "COMPLETED", _message_ field is empty, when _request_status_ is "ERROR", _message_ field carries a string with the error message.
 
