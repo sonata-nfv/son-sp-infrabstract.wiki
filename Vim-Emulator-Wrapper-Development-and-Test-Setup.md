@@ -41,4 +41,10 @@ For example, you can execute the VIMEmuIntegrationTest:
 1. Clone repo and start maven workflow producing JARs
 2. Invoke VIMEmuIntegrationTest:
 
-`son-sp-infrabstract/vim-adaptor/adaptor$ mvn -Dtest=VIMEmuIntegrationTest test`
+`son-sp-infrabstract/vim-adaptor/adaptor$ mvn -Dtest=VIMEmuIntegrationTest test` 
+deploys an [example service](https://github.com/sonata-nfv/son-examples/tree/5338554f36d014ee5f339261b05c54f94249180e/service-projects/sonata-fw-vtc-service-emu) on vim-emu. The deployment involves setting up containers, network interfaces and a service chain.
+
+# Assumptions
+The implementation of the vim-emu wrapper is made along with assumptions:
+- Every VNF consists of one VDU
+- Forwarding path is equal to ConnectionPoints in NSD
